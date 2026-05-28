@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Global Climate Updates</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#eef7f3;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(90deg,#0b8457,#1fab89);
+      color:white;
+      padding:25px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+
+    nav{
+      background:#065f46;
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      padding:15px 20px;
+      display:block;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      background:#0b8457;
+    }
+
+    .hero{
+      background:url('https://images.unsplash.com/photo-1473773508845-188df298d2d1?q=80&w=1200') center/cover no-repeat;
+      height:400px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.6);
+      padding:30px;
+      border-radius:10px;
+      width:80%;
+    }
+
+    .hero h2{
+      font-size:42px;
+      margin-bottom:15px;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:30px;
+      color:#0b8457;
+      font-size:32px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card h3{
+      color:#0b8457;
+      margin-bottom:10px;
+    }
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px;
+      margin-top:40px;
+    }
+
+    .stat-box{
+      background:#1fab89;
+      color:white;
+      padding:30px;
+      border-radius:10px;
+      text-align:center;
+    }
+
+    .stat-box h2{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+
+    .newsletter{
+      background:white;
+      padding:40px;
+      margin-top:50px;
+      border-radius:12px;
+      text-align:center;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .newsletter input{
+      padding:12px;
+      width:300px;
+      max-width:90%;
+      border:1px solid #ccc;
+      border-radius:5px;
+      margin-top:15px;
+    }
+
+    .newsletter button{
+      padding:12px 20px;
+      border:none;
+      background:#0b8457;
+      color:white;
+      border-radius:5px;
+      cursor:pointer;
+      margin-left:10px;
+    }
+
+    .newsletter button:hover{
+      background:#065f46;
+    }
+
+    footer{
+      background:#065f46;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:30px;
+      }
+
+      nav{
+        flex-direction:column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Global Climate Updates</h1>
+    <p>Latest Environmental News, Weather Trends & Sustainability Insights</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Climate News</a>
+    <a href="#">Global Warming</a>
+    <a href="#">Renewable Energy</a>
+    <a href="#">Environment</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Protecting Our Planet Together</h2>
+      <p>
+        Stay informed with real-time climate updates, environmental reports,
+        and sustainability initiatives from around the world.
+      </p>
+    </div>
+  </section>
+
+  <div class="container">
+
+    <h2 class="section-title">Latest Climate Updates</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1569163139394-de4e4f43e4e5?q=80&w=1000" alt="Climate">
+        <div class="card-content">
+          <h3>Rising Global Temperatures</h3>
+          <p>
+            Scientists report increasing global temperatures due to greenhouse
+            gas emissions and changing weather patterns.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1000" alt="Forest">
+        <div class="card-content">
+          <h3>Forest Conservation</h3>
+          <p>
+            Global organizations continue major reforestation efforts to reduce
+            carbon emissions and protect biodiversity.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1000" alt="Renewable">
+        <div class="card-content">
+          <h3>Renewable Energy Growth</h3>
+          <p>
+            Solar and wind energy adoption is rapidly increasing worldwide,
+            supporting cleaner and greener energy systems.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="stats">
+
+      <div class="stat-box">
+        <h2>1.5°C</h2>
+        <p>Global Warming Alert Level</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>35%</h2>
+        <p>Renewable Energy Usage Increase</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>120+</h2>
+        <p>Countries Supporting Climate Goals</p>
+      </div>
+
+      <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Environmental Monitoring</p>
+      </div>
+
+    </div>
+
+    <div class="newsletter">
+      <h2>Subscribe for Climate Alerts</h2>
+      <p>
+        Receive the latest climate news, sustainability tips,
+        and environmental updates directly to your inbox.
+      </p>
+
+      <input type="email" placeholder="Enter your email">
+      <button>Subscribe</button>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Global Climate Updates | Sustainable Future for Everyone</p>
+  </footer>
+
+</body>
+</html>
